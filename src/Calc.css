@@ -1,0 +1,30 @@
+.calculator-container {
+  width: 300px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: serif;
+}
+.result-display {
+  font-size: 20px;
+  margin: 10px 0;
+  color: #878686;
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+input {
+  width: 200px;
+  height: 25px;
+  font-size: 16px;
+}
+button {
+  height: 50px;
+  font-size: 20px;
+  border: 2px solid black;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  margin-top: 5px;
+}
